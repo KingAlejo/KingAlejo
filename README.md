@@ -27,7 +27,7 @@
 ```ts
 const alejandro = {
   alias:    "KingAlejo",
-  role:     "full-stack & blockchain builder",
+  role:     "Software Developer",
   location: "🌴 Costa Rica (yes, I code in the jungle)",
   building: ["Dojo OS @ DojoCoding", "AI agents", "onchain tooling"],
   stack:    ["TypeScript", "Solidity", "React", "Node", "Supabase"],
