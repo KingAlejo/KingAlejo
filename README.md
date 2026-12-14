@@ -65,6 +65,7 @@ Full-stack software and **blockchain** engineer who ships real products end to e
 **Won the global ETHDenver Flash-Loan Competition.**
 
 My team architected an advanced **cross-chain flash-loan solution** built on **Optimism Superchain interoperability** — moving capital and executing logic across chains in a single atomic transaction. High-stakes, high-speed, on the biggest stage in web3.
+https://devfolio.co/projects/super-flash-loan-f9aa
 
 <img src="https://img.shields.io/badge/ETHDenver-000000?style=for-the-badge&labelColor=161b22&logo=ethereum&logoColor=white" alt="ETHDenver" />
 <img src="https://img.shields.io/badge/Optimism%20Superchain-FF0420?style=for-the-badge&labelColor=161b22&logo=optimism&logoColor=white" alt="Optimism Superchain" />
